@@ -1,0 +1,9 @@
+number: 4
+title: Adopt Trunk-Based Development
+author: Marcus Webb
+status: draft
+created: '2024-04-10'
+updated: '2026-04-25'
+filename: RFC-0004-adopt-trunk-based-development.md
+summary: Move from long-lived feature branching to trunk-based development to reduce
+  merge conflicts, shorten integration cycles, and increase deployment frequency.

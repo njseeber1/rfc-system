@@ -1,0 +1,9 @@
+number: 1
+title: Adopt TypeScript for All New Frontend Projects
+author: Nick Seeber
+status: accepted
+created: '2024-01-15'
+updated: '2024-02-08'
+filename: RFC-0001-adopt-typescript-for-all-new-frontend-projects.md
+summary: Require TypeScript for all new frontend projects and establish a migration
+  timeline for existing JavaScript codebases.

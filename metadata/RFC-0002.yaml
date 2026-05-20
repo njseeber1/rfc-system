@@ -1,0 +1,9 @@
+number: 2
+title: Migrate from Jenkins to GitHub Actions
+author: Nick Seeber
+status: accepted
+created: '2024-02-12'
+updated: '2024-03-01'
+filename: RFC-0002-migrate-from-jenkins-to-github-actions.md
+summary: Migrate CI/CD pipelines from self-hosted Jenkins to GitHub Actions to reduce
+  operational burden and improve integration with our GitHub-based workflow.

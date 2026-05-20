@@ -1,0 +1,9 @@
+number: 3
+title: Implement Feature Flags Using LaunchDarkly
+author: Sarah Chen
+status: review
+created: '2024-03-18'
+updated: '2024-04-02'
+filename: RFC-0003-implement-feature-flags-using-launchdarkly.md
+summary: Adopt LaunchDarkly as our feature flag platform to decouple releases from
+  deployments and enable progressive delivery.
